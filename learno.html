@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>LearnO Details - Arya Rajeev</title>
+  
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary-color: #ffb727; /* Global Theme Gold */
+      --mern-blue: #007bff;
+      --secondary-dark: #2c3e50;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #444;
+      background-color: #fcfcfc;
+    }
+
+    .breadcrumb-item a {
+      color: var(--secondary-dark);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .breadcrumb-item a:hover { color: var(--primary-color); }
+
+    .project-container {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .section-header {
+      border-left: 5px solid var(--mern-blue);
+      padding-left: 15px;
+      margin-bottom: 25px;
+      color: var(--secondary-dark);
+    }
+
+    /* Tech Stack Pills */
+    .tech-badge {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 5px;
+      background: #f0f2f5;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--secondary-dark);
+      transition: all 0.3s ease;
+    }
+    .tech-badge:hover {
+      background: var(--mern-blue);
+      color: #fff;
+      transform: translateY(-3px);
+    }
+
+    /* System Architecture Cards */
+    .arch-card {
+      padding: 20px;
+      border-radius: 10px;
+      background: #fff;
+      margin-bottom: 20px;
+      border: 1px solid #eee;
+      border-top: 4px solid var(--mern-blue);
+      transition: 0.3s;
+    }
+    .arch-card:hover {
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .btn-github {
+      background-color: #24292e;
+      color: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-github:hover {
+      background-color: #444;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="main">
+    <section class="section py-5">
+      <div class="container">
+        
+        <nav aria-label="breadcrumb" class="mb-4" data-aos="fade-down">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="services.html">Projects</a></li>
+            <li class="breadcrumb-item active">LearnO Details</li>
+          </ol>
+        </nav>
+
+        <div class="project-container" data-aos="fade-up">
+          <div class="row">
+            <div class="col-lg-8">
+              <h2 class="fw-bold mb-2">LearnO - Interactive Learning Platform</h2>
+              <p class="text-muted mb-4">A Gamified Educational Hub for Children's Adaptive Learning</p>
+              
+              <h4 class="section-header">Project Overview</h4>
+              <p>
+                LearnO is a full-stack educational platform built to facilitate adaptive learning for children. 
+                The system provides gamified modules for core subjects and speech therapy, designed with a 
+                highly engaging and accessible user interface.
+              </p>
+
+              
+
+
+
+
+              <h4 class="section-header mt-5">Core Features & Architecture</h4>
+              
+              <div class="arch-card">
+                <h5><i class="bi bi-mic-fill me-2"></i>Speech Therapy Module</h5>
+                <p class="mb-0">Integrated the <strong>Web Speech API</strong> to perform real-time pronunciation analysis, allowing children to practice speech in a supportive, digital environment.</p>
+              </div>
+
+              <div class="arch-card">
+                <h5><i class="bi bi-graph-up me-2"></i>Parental Analytics Dashboard</h5>
+                <p class="mb-0">Developed a dedicated tracking dashboard using <strong>Chart.js</strong> to provide parents with visualized reports on a child's learning progress and milestone achievements.</p>
+              </div>
+
+              <div class="arch-card">
+                <h5><i class="bi bi-hdd-network me-2"></i>Full-Stack Integration</h5>
+                <p class="mb-0">Leveraged a <strong>RESTful API</strong> architecture to bridge the React front-end with a Node.js/Express backend, ensuring seamless data persistence in <strong>MongoDB</strong>.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 mt-4 mt-lg-0">
+              <div class="sticky-top" style="top: 100px;">
+                <div class="p-4 bg-light rounded shadow-sm border">
+                  <h5 class="fw-bold mb-3">Tech Stack</h5>
+                  <div class="d-flex flex-wrap">
+                    <span class="tech-badge">MongoDB</span>
+                    <span class="tech-badge">Express.js</span>
+                    <span class="tech-badge">React</span>
+                    <span class="tech-badge">Node.js</span>
+                    <span class="tech-badge">Web Speech API</span>
+                    <span class="tech-badge">Chart.js</span>
+                  </div>
+
+                  <hr class="my-4">
+                  
+                  <h5 class="fw-bold mb-3">Systems Highlights</h5>
+                  <ul class="list-unstyled">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Component-Based Architecture</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> State Management</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Adaptive UI/UX Design</li>
+                  </ul>
+
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

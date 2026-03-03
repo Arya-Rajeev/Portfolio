@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Expense Tracker Details - Arya Rajeev</title>
+  
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary-color: #ffb727;
+      --db-cyan: #0dcaf0;
+      --secondary-dark: #2c3e50;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #444;
+      background-color: #fcfcfc;
+    }
+
+    .breadcrumb-item a {
+      color: var(--secondary-dark);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .breadcrumb-item a:hover { color: var(--primary-color); }
+
+    .project-container {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .section-header {
+      border-left: 5px solid var(--db-cyan);
+      padding-left: 15px;
+      margin-bottom: 25px;
+      color: var(--secondary-dark);
+    }
+
+    /* Tech Stack Pills */
+    .tech-badge {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 5px;
+      background: #f0f2f5;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--secondary-dark);
+      transition: all 0.3s ease;
+    }
+    .tech-badge:hover {
+      background: var(--db-cyan);
+      color: #fff;
+      transform: translateY(-3px);
+    }
+
+    /* Database Feature Cards */
+    .db-card {
+      padding: 20px;
+      border-radius: 10px;
+      background: #f8f9fa;
+      margin-bottom: 20px;
+      border-left: 4px solid var(--db-cyan);
+      transition: 0.3s;
+    }
+    .db-card:hover {
+      background: #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .btn-github {
+      background-color: #24292e;
+      color: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="main">
+    <section class="section py-5">
+      <div class="container">
+        
+        <nav aria-label="breadcrumb" class="mb-4" data-aos="fade-down">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="services.html">Projects</a></li>
+            <li class="breadcrumb-item active">Expense Tracker Details</li>
+          </ol>
+        </nav>
+
+        <div class="project-container" data-aos="fade-up">
+          <div class="row">
+            <div class="col-lg-8">
+              <h2 class="fw-bold mb-2">Family Expense Tracker</h2>
+              <p class="text-muted mb-4">Web Application for Managing Personal and Shared Finances</p>
+              
+              <h4 class="section-header">Project Overview</h4>
+              <p>
+                The Expense Tracker is a robust web application built to help users manage their personal and shared family finances. 
+                The core focus of this project was developing a secure relational database schema** to handle complex financial data while 
+                maintaining strict user privacy and data integrity.
+              </p>
+
+              
+
+              <h4 class="section-header mt-5">Core Features & Database Design</h4>
+              
+              <div class="db-card">
+                <h5><i class="bi bi-shield-lock-fill me-2"></i>Role-Based Access Control (RBAC)</h5>
+                <p class="mb-0">Designed and implemented a custom RBAC system to manage distinct user permissions, ensuring that shared family expenses are visible to all members while personal records remain private.</p>
+              </div>
+
+              <div class="db-card">
+                <h5><i class="bi bi-bell-fill me-2"></i>Smart Budgeting & Alerts</h5>
+                <p class="mb-0">Integrated a notification system that monitors monthly usage against preset budget limits, automatically triggering alerts when spending reaches 75% of the allocated threshold.</p>
+              </div>
+
+              <div class="db-card">
+                <h5><i class="bi bi-table me-2"></i>Optimized Schema Design</h5>
+                <p class="mb-0">Developed a normalized MySQL database schema to minimize redundancy and ensure fast query execution for generating monthly financial summaries and transaction histories.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 mt-4 mt-lg-0">
+              <div class="sticky-top" style="top: 100px;">
+                <div class="p-4 bg-light rounded shadow-sm border">
+                  <h5 class="fw-bold mb-3">Tech Stack</h5>
+                  <div class="d-flex flex-wrap">
+                    <span class="tech-badge">MySQL</span>
+                    <span class="tech-badge">PHP / Node.js</span>
+                    <span class="tech-badge">HTML/CSS</span>
+                    <span class="tech-badge">Bootstrap</span>
+                    <span class="tech-badge">SQL Queries</span>
+                  </div>
+
+                  <hr class="my-4">
+                  
+                  <h5 class="fw-bold mb-3">Security & Logic</h5>
+                  <ul class="list-unstyled">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-info me-2"></i> Relational Database Design </li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-info me-2"></i> User Authentication</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-info me-2"></i> Data Integrity Constraints</li>
+                  </ul>
+
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

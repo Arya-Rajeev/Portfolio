@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Drishti Details - Arya Rajeev</title>
+  
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary-color: #ffb727;
+      --secondary-color: #2c3e50;
+      --accent-teal: #20c997;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #444;
+      background-color: #fcfcfc;
+    }
+
+    /* Breadcrumb styling */
+    .breadcrumb-item a {
+      color: var(--secondary-color);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .breadcrumb-item a:hover { color: var(--primary-color); }
+
+    /* Interactive Project Card */
+    .project-container {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .section-header {
+      border-left: 5px solid var(--primary-color);
+      padding-left: 15px;
+      margin-bottom: 25px;
+      color: var(--secondary-color);
+    }
+
+    /* Tech Stack Pills */
+    .tech-badge {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 5px;
+      background: #f0f2f5;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    .tech-badge:hover {
+      background: var(--primary-color);
+      color: #fff;
+      transform: translateY(-3px);
+    }
+
+    /* System Logic Steps */
+    .logic-step {
+      padding: 20px;
+      border-radius: 10px;
+      background: #f8f9fa;
+      margin-bottom: 15px;
+      border-left: 4px solid var(--accent-teal);
+      transition: 0.3s;
+    }
+    .logic-step:hover {
+      background: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .btn-github {
+      background-color: #24292e;
+      color: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-github:hover {
+      background-color: #444;
+      color: #fff;
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="main">
+    <section class="section py-5">
+      <div class="container">
+        
+        <nav aria-label="breadcrumb" class="mb-4" data-aos="fade-down">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="services.html">Projects</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Drishti Details</li>
+          </ol>
+        </nav>
+
+        <div class="project-container" data-aos="fade-up">
+          <div class="row">
+            <div class="col-lg-8">
+              <h2 class="fw-bold mb-2">Drishti: Transit Safety System</h2>
+              <p class="text-muted mb-4">Proactive Driver Vetting & Transit Safety Integration</p>
+              
+              <h4 class="section-header">Project Overview</h4>
+              <p>
+                Drishti is a proactive transit safety system whose primary feature is an alcohol sensing module designed to detect intoxication and prevent unauthorized vehicle operation. By bridging hardware-level sensors with a high-level Python backend, the system creates a real-time safety barrier for public and private transport.
+              </p>
+
+              
+
+              <h4 class="section-header mt-5">Technical Implementation</h4>
+              <div class="logic-step">
+                <h5><i class="bi bi-shield-check me-2"></i>Primary: Alcohol Detection</h5>
+                <p class="mb-0">Integrated specialized hardware sensors to monitor air quality inside the driver's cabin. If intoxication thresholds are met, the system triggers a real-time hardware lockout to prevent vehicle ignition.</p>
+              </div>
+
+              <div class="logic-step">
+                <h5><i class="bi bi-person-bounding-box me-2"></i>Driver Authentication</h5>
+                <p class="mb-0">Utilized Python and OpenCV to implement a facial recognition gateway. This ensures that only authorized personnel can initiate vehicle operation, preventing unauthorized use.</p>
+              </div>
+
+              <div class="logic-step">
+                <h5><i class="bi bi-eye me-2"></i>Drowsiness Monitoring</h5>
+                <p class="mb-0">Developed a computer vision module using the Eye Aspect Ratio (EAR) algorithm. The system analyzes facial landmarks in real-time to detect fatigue and alerts the driver immediately if drowsiness is detected.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 mt-4 mt-lg-0">
+              <div class="sticky-top" style="top: 100px;">
+                <div class="p-4 bg-light rounded shadow-sm border">
+                  <h5 class="fw-bold mb-3">Tech Stack</h5>
+                  <div class="d-flex flex-wrap">
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">OpenCV</span>
+                    <span class="tech-badge">Embedded Systems</span>
+                    <span class="tech-badge">Sensor Integration</span>
+                    <span class="tech-badge">Facial Recognition</span>
+                    <span class="tech-badge">EAR Algorithm</span>
+                  </div>
+
+                  <hr class="my-4">
+                  
+                  <h5 class="fw-bold mb-3">Key Skills Demonstrated</h5>
+                  <ul class="list-unstyled">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Computer Vision</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> System Architecture</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Real-time Monitoring</li>
+                  </ul>
+
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>

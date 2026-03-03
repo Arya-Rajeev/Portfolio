@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arya Rajeev – UI/UX Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0c10;--panel:#111318;--ink:#e7eaee;--muted:#a9b0ba;--brand:#6ae2c2;--accent:#8aa4ff;--ring:rgba(106,226,194,.35)
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1150px;margin:0 auto;padding:0 20px}
+    .nav{position:sticky;top:0;z-index:999;background:rgba(11,12,16,.7);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 6px var(--ring)}
+    .menu{display:flex;gap:22px}
+    .menu a{font-weight:500;color:var(--muted)}
+    .menu a:hover{color:var(--ink)}
+
+    /* Hero */
+    .hero{position:relative;overflow:hidden}
+    .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;padding:80px 0}
+    @media (max-width: 900px){.hero .wrap{grid-template-columns:1fr;padding:48px 0}}
+    .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:8px 12px;border-radius:999px;color:var(--muted)}
+    .cta{display:flex;gap:14px;margin-top:24px}
+    .btn{padding:12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));color:var(--ink);font-weight:600}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--accent));color:#0a0b0f;border:0}
+    .kpi{display:flex;gap:28px;margin-top:26px;color:var(--muted)}
+    .kpi div b{display:block;color:var(--ink);font-size:20px}
+    .heroCard{background:radial-gradient(1200px 700px at 80% -10%,rgba(138,164,255,.15),transparent 60%),
+              radial-gradient(1000px 600px at -10% 110%,rgba(106,226,194,.14),transparent 60%),var(--panel);border:1px solid rgba(255,255,255,.08);
+              padding:24px;border-radius:20px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+    .heroCard img{width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.08)}
+
+    /* Section */
+    section{padding:72px 0;border-top:1px solid rgba(255,255,255,.06)}
+    h2{font-size:28px;margin:0 0 18px}
+    .sub{color:var(--muted);margin-top:6px}
+
+    /* Skills */
+    .skills{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:20px}
+    @media (max-width: 900px){.skills{grid-template-columns:repeat(3,1fr)}}
+    .pill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:10px 12px;border-radius:999px;text-align:center}
+
+    /* Projects */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    @media (max-width: 1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width: 640px){.grid{grid-template-columns:1fr}}
+    .card{position:relative;background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease}
+    .card:hover{transform:translateY(-4px);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+    .thumb{aspect-ratio: 16/10;background:linear-gradient(135deg,rgba(138,164,255,.2),rgba(106,226,194,.2));display:flex;align-items:center;justify-content:center}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .card .body{padding:16px 16px 18px}
+    .tag{display:inline-flex;gap:8px;align-items:center;color:#0b0c10;background:var(--brand);padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px}
+    .title{margin:12px 0 4px;font-weight:700}
+    .meta{color:var(--muted);font-size:14px}
+
+    /* Case Study */
+    .cs{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:16px}
+    @media (max-width: 900px){.cs{grid-template-columns:1fr}}
+    .cs .pane{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px}
+    .cs h3{margin:6px 0 10px}
+    .list{display:grid;gap:10px;color:var(--muted)}
+    .list b{color:var(--ink)}
+
+    /* Footer */
+    footer{padding:36px 0;color:var(--muted)}
+    .contact{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .contact a{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+
+    /* Small helpers */
+    .sr{position:absolute;left:-9999px}
+    .divider{height:1px;background:rgba(255,255,255,.06);margin:14px 0}
+  </style>
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Arya Rajeev</span>
+      </a>
+      <div class="menu" role="navigation" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#case">Case Study</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="top">
+    <div class="container wrap">
+      <div>
+        <span class="chip" aria-label="Role">UI/UX Designer · Product Thinker</span>
+        <h1 style="font-size:44px;line-height:1.1;margin:14px 0 10px">I design calm, intuitive interfaces that solve real problems.</h1>
+        <p style="color:var(--muted);max-width:60ch">I blend research, systems thinking, and clean visuals to craft accessible experiences. Currently building playful learning tools and thoughtful dashboards.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">View Work</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+        <div class="kpi" aria-label="Highlights">
+          <div><b>12+</b> Screens/flow per project</div>
+          <div><b>4</b> End‑to‑end case studies</div>
+          <div><b>3</b> Domains: EdTech · Mobility · Web</div>
+        </div>
+      </div>
+      <aside class="heroCard" aria-label="Featured preview">
+        <img alt="Device mockups placeholder" src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1400&auto=format&fit=crop"/>
+        <div class="divider"></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+          <div>
+            <div class="tag">Featured</div>
+            <div class="title">LearnO – Gamified Learning</div>
+            <div class="meta">Mobile · Accessibility · Voice</div>
+          </div>
+          <a class="btn" href="#case" aria-label="Jump to case study">Open Case</a>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <h2>Skills & Tools</h2>
+      <p class="sub">Research · Wireframing · Prototyping · Visual Design · Accessibility · Design Systems</p>
+      <div class="skills" aria-label="Skill list">
+        <div class="pill">Figma</div>
+        <div class="pill">Adobe XD</div>
+        <div class="pill">Prototyping</div>
+        <div class="pill">Usability Testing</div>
+        <div class="pill">Design Systems</div>
+        <div class="pill">HTML/CSS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section id="work">
+    <div class="container">
+      <h2>Selected Work</h2>
+      <p class="sub">A mix of shipped features and concept explorations.</p>
+      <div class="grid" role="list">
+        <!-- Project Card 1 -->
+        <article class="card" role="listitem">
+          <div class="thumb"><img alt="LearnO preview" src="https://images.unsplash.com/photo-1557264337-e8a93017fe92?q=80&w=1400&auto=format&fit=crop"></div>
+          <div class="body">
+            <span class="tag">Case Study</span>
+            <div class="title">LearnO – Gamified Learning for Kids</div>
+            <div class="meta">Mobile • Research → Prototype → Test</div>
+          </div>
+        </article>
+        <!-- Project Card 2 -->
+        <article class="card" role="listitem">
+          <div class="thumb"><img alt="Portfolio website" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1400&auto=format&fit=crop"></div>
+          <div class="body">
+            <span class="tag">Web</span>
+            <div class="title">Nest Digital – Portfolio Website</div>
+            <div class="meta">Responsive • CMS‑ready • System</div>
+          </div>
+        </article>
+        <!-- Project Card 3 -->
+        <article class="card" role="listitem">
+          <div class="thumb"><img alt="Dashboard" src="https://images.unsplash.com/photo-1555421689-43cad7100751?q=80&w=1400&auto=format&fit=crop"></div>
+          <div class="body">
+            <span class="tag">Dashboard</span>
+            <div class="title">Smart Drunk‑Driver Detection UI</div>
+            <div class="meta">Web • Alerts • Data Viz</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Case Study -->
+  <section id="case">
+    <div class="container">
+      <h2>Case Study · LearnO</h2>
+      <p class="sub">From problem to prototype: designing an inclusive learning app.</p>
+      <div class="cs">
+        <div class="pane">
+          <h3>Overview</h3>
+          <div class="list">
+            <div><b>Problem</b><br/>Children with learning difficulties struggle to stay engaged using text‑heavy apps.</div>
+            <div><b>Goal</b><br/>Design a playful, low‑cognitive‑load experience with audio guidance and rewards.</div>
+            <div><b>Role</b><br/>End‑to‑end: research, flows, UI, prototype, tests</div>
+          </div>
+          <div class="divider"></div>
+          <h3>Process</h3>
+          <div class="list">
+            <div>• Interviews with parents/teachers → distilled pain points</div>
+            <div>• Task flows + low‑fi wireframes in Figma</div>
+            <div>• Visual system: color tokens, type scale, components</div>
+            <div>• Prototype + usability tests (moderated)</div>
+          </div>
+        </div>
+        <div class="pane">
+          <img alt="Case study mock" style="width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.08)" src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=1400&auto=format&fit=crop"/>
+          <p class="sub" style="margin:10px 2px 0">Highlight screens: Onboarding · Module selection · Rewards · Progress</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="container">
+      <h2>Design Principles</h2>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="pane" style="padding:16px;border-radius:14px;background:var(--panel);border:1px solid rgba(255,255,255,.08)">
+          <h3>Clarity first</h3>
+          <p class="sub">Reduce cognitive load with clear hierarchy and focused tasks.</p>
+        </div>
+        <div class="pane" style="padding:16px;border-radius:14px;background:var(--panel);border:1px solid rgba(255,255,255,.08)">
+          <h3>Accessible by default</h3>
+          <p class="sub">Color contrast, larger tap targets, voice hints, and forgiving flows.</p>
+        </div>
+        <div class="pane" style="padding:16px;border-radius:14px;background:var(--panel);border:1px solid rgba(255,255,255,.08)">
+          <h3>Systemic design</h3>
+          <p class="sub">Reusable components and tokens to scale quickly and consistently.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Let’s collaborate</h2>
+      <p class="sub">Open to UI/UX internships and product design roles. Based in Kerala · Available remote.</p>
+      <div class="contact">
+        <a href="mailto:arya.raja@example.com" aria-label="Email">✉️ Email</a>
+        <a href="https://www.behance.net/" target="_blank" rel="noreferrer">Behance</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="#" target="_blank" rel="noreferrer">Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Arya Rajeev · UI/UX Designer</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear()
+    // Smooth anchor scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1);const el=document.getElementById(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'})}})
+    })
+  </script>
+</body>
+</html>

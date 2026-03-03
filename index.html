@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Arya Rajeev | Software Engineer Aspirant</title>
+  
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-blue: #004a99;
+      --accent-gold: #ffb727;
+    }
+    body { font-family: 'Poppins', sans-serif; color: #444; }
+    
+    /* Hero Section - Clean & Professional */
+    #hero {
+      padding: 80px 0;
+      background: #fdfdfd;
+      border-bottom: 1px solid #eee;
+    }
+    .hero-img {
+      max-width: 220px;
+      border: 6px solid #fff;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+    .hero-name { font-size: 3rem; fw-bold; color: var(--primary-blue); }
+    
+    /* Profile Summary Section */
+    .summary-section { padding: 60px 0; background: #fff; }
+    .section-title { 
+      font-size: 1.5rem; 
+      font-weight: 700; 
+      color: var(--primary-blue); 
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Stats for Quick Review */
+    .stat-box {
+      border-left: 3px solid var(--accent-gold);
+      padding: 10px 20px;
+      background: #f9f9f9;
+      margin-bottom: 15px;
+    }
+    .stat-box strong { font-size: 1.25rem; color: #333; }
+
+    /* Footer - Simplified */
+    #footer { padding: 30px 0; background: #f4f4f4; color: #666; border-top: 1px solid #ddd; }
+  </style>
+</head>
+
+<body>
+
+  <header id="header" class="header d-flex align-items-center sticky-top shadow-sm bg-white">
+    <div class="container-fluid d-flex align-items-center justify-content-between px-lg-5">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename" style="color: var(--primary-blue); font-weight: 800; font-size: 1.5rem;">ARYA RAJEEV</h1>
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul class="d-flex list-unstyled m-0">
+          <li><a href="index.html" class="px-3 active text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="px-3 text-decoration-none text-dark">About</a></li>
+          <li><a href="resume.html" class="px-3 text-decoration-none text-dark">Resume</a></li>
+          <li><a href="services.html" class="px-3 text-decoration-none text-dark">Projects</a></li>
+          <li><a href="contact.html" class="px-3 text-decoration-none text-dark">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-social-links">
+        <a href="https://github.com/Arya-Rajeev" target="_blank" class="ms-3 text-dark fs-5"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/arya-rajeev-b02305256/" target="_blank" class="ms-3 text-dark fs-5"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-4 text-center" data-aos="fade-right">
+            <img src="assets/img/Profile3.jpg" alt="Arya Rajeev" class="hero-img rounded-circle img-fluid">
+          </div>
+          <div class="col-lg-8 text-center text-lg-start" data-aos="fade-left">
+            <h1 class="hero-name">Arya Rajeev</h1>
+            <p class="fs-4 text-muted mb-4">
+              <span class="typed" data-typed-items="Software Engineer Aspirant, Full-Stack Developer, Angular Specialist, Python Developer"></span>
+            </p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+              <a href="services.html" class="btn btn-primary btn-lg px-5" style="background: var(--primary-blue); border: none;">View Projects</a>
+              <a href="resume.html" class="btn btn-outline-secondary btn-lg px-5">Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="summary-section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7" data-aos="fade-up">
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="lead" style="font-size: 1.1rem; line-height: 1.8;">
+              Aspiring Software Engineer and Computer Science student at Saintgits College of Engineering with a strong foundation in Data Structures, Algorithms (DSA), and Database Management Systems (DBMS). Proficient in Python, C, and SQL, with hands-on experience in full-stack development and robust database design. Proven ability to bridge technical execution with leadership, evidenced by active roles in innovation management and large-scale event coordination as an Operations Lead.
+            </p>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <h2 class="section-title">Key Metrics</h2>
+            <div class="stat-box">
+              <strong>7.53 CGPA</strong> 
+              <div class="small text-muted text-uppercase">Academic Standing</div>
+            </div>
+            <div class="stat-box">
+              <strong>3 Technical Internships</strong> 
+              <div class="small text-muted text-uppercase">Industrial Exposure</div>
+            </div>
+            <div class="stat-box">
+              <strong>MERN & Angular</strong> 
+              <div class="small text-muted text-uppercase">Primary Tech Stack</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="container text-center">
+      <p class="mb-1 fw-bold">Arya Rajeev</p>
+      <p class="mb-0 small">Kottayam, Kerala | aryarajeev.2304@gmail.com</p>
+      <p class="mt-3 mb-0 smaller text-muted">© 2026 Arya Rajeev. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+    
+    const typed = document.querySelector('.typed');
+    if (typed) {
+      new Typed('.typed', {
+        strings: typed.getAttribute('data-typed-items').split(','),
+        loop: true,
+        typeSpeed: 60,
+        backSpeed: 30,
+        backDelay: 2000
+      });
+    }
+  </script>
+</body>
+</html>
